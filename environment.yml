@@ -1,0 +1,16 @@
+name: fairface
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - torch
+    - torchvision
+    - ultralytics
+    - opencv-python
+    - pillow
+    - numpy
+    - huggingface_hub

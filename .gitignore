@@ -1,0 +1,26 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch Model Weights (Auto-downloaded on first run)
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Output & Snapshots
+output/
+snapshots/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
